@@ -28,14 +28,20 @@ If the assistant instead tries to act without confirming, or asks for sensitive 
 
 - An assistant account with **Projects** (ChatGPT / Claude) or **Gems** (Gemini).
 - Scheduled tasks/automations if your plan and client support them. If they are unavailable, the installer produces ready-to-copy prompts instead.
-- About 5–10 minutes to answer the setup questions.
+- **As little as ~2 minutes.** The installer first asks how much you want to customize:
+  - **Simple (~2 min)** — just your location; sensible defaults for the rest.
+  - **Advanced (~5–7 min)** — the choices that matter most (interests, sources, scope, which briefings).
+  - **Full control (~12–15 min)** — every option, including per-task scheduling.
+  You can start Simple and deepen any setting later. Whatever a shorter interview
+  skips is filled with a clearly-labeled default and shown to you for approval
+  before anything is saved — a shorter interview means fewer questions, not less control.
 
 ## Install
 
 1. Create a new **Project** (ChatGPT / Claude) or **Gem** (Gemini) named **Citizen Copilot**.
 2. Open it and start a new chat inside it.
 3. Open `BOOTSTRAP_PROMPT.md`, copy everything between `BEGIN BOOTSTRAP PROMPT` and `END BOOTSTRAP PROMPT`, and paste it into the chat.
-4. Answer the interview. The installer asks one question at a time. You may say `use defaults`, `skip`, or `back` at any point.
+4. Answer the interview. It first asks your **depth** — Simple, Advanced, or Full control (see above) — then asks one question at a time for that depth. You may say `use defaults`, `skip`, or `back` at any point; `use defaults` on any question accepts the sensible default and moves on.
 5. When it shows the completed **Project instructions**, copy that block into the Project's instructions/settings field.
 6. Return to the installer chat and say `done`.
 7. Review the proposed recurring-task table. Nothing recurring should be created until you explicitly approve it.
